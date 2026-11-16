@@ -1,0 +1,8 @@
+# A2DP offload, as in stock OxygenOS 16 (OPD2403) vendor/build.prop. AOSPA-based ROMs omit these, so the
+# spatial output (primary module, Qualcomm PAL) cannot reach Bluetooth. Delete this file and reboot to undo.
+ro.bluetooth.a2dp_offload.supported=true
+persist.bluetooth.a2dp_offload.disabled=false
+persist.bluetooth.a2dp_offload.cap=sbc-aac-aptx-aptxhd-ldac
+persist.vendor.qcom.bluetooth.a2dp_offload_cap=sbc-aptx-aptxtws-aptxhd-aac-ldac-aptxadaptiver2
+persist.vendor.bt.a2dp_offload_cap=sbc-aptx-aptxtws-aptxhd-aac-ldac
+vendor.audio.feature.a2dp_offload.enable=true

@@ -1,0 +1,6 @@
+id=pad2-spatial
+name=Pad 2 spatial audio (OnePlus spatializer + Dolby multichannel + A2DP offload)
+version=v1.0
+versionCode=10
+author=ardyln
+description=Makes Android's spatializer work on the OnePlus Pad 2 under AOSP-based ROMs: adds the stock OxygenOS spatializer the ROM omits (with a wrapper that sends its channel-count parameter), starts the untouched Dolby C2 decoder with libspatforce preloaded so Atmos arrives as multichannel, and turns on stock A2DP offload. All in a tmpfs at boot; disable the module and reboot to undo.
